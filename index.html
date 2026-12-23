@@ -30,6 +30,17 @@ footer{background:#292722;color:#a9a196;padding:24px 0;border-top:1px solid #494
 @media(max-width:850px){.hero{grid-template-columns:1fr;gap:35px}.hero-art{height:510px}.intro{grid-template-columns:1fr;gap:25px}.about{gap:45px}.gallery-image,.gallery-card:nth-child(2) .gallery-image,.gallery-card:nth-child(3) .gallery-image{height:340px}}
 @media(max-width:600px){.wrap{width:calc(100% - 36px)}header{height:72px}nav{gap:12px;font-size:8px}.brand{font-size:19px}.nav-cta{padding:10px}.hero{padding:48px 0 65px;min-height:0}h1{font-size:58px;letter-spacing:-2.5px}.hero-art{height:390px;gap:8px}.hero-top{margin-top:18px}.hero-bottom{margin-bottom:15px}.stamp{width:74px;height:74px;font-size:12px;left:42%}.intro{padding:62px 0}.section-head{display:block}.section-head p{margin-top:15px}.gallery{grid-template-columns:1fr;gap:30px}.gallery-card:nth-child(2),.gallery-card:nth-child(3){margin:0}.gallery-image,.gallery-card:nth-child(2) .gallery-image,.gallery-card:nth-child(3) .gallery-image{height:420px}.work{padding-bottom:75px}.statement{padding:72px 18px}.about{grid-template-columns:1fr;padding:75px 0;gap:50px}.about-photo{height:420px;margin-right:15px}.about h2{font-size:52px}.service strong{font-size:22px}.service span{font-size:8px}.contact{padding:75px 0}.contact-inner{display:block}.contact-note{margin-top:40px}.foot{flex-direction:column;gap:10px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+
+.quick-enquiry{padding:8px 0 105px}
+.enquiry-card{background:#eee9df;padding:42px 48px;display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center;position:relative;overflow:hidden}
+.enquiry-card:after{content:"";position:absolute;width:240px;height:240px;border:1px solid #b77e7040;border-radius:50%;right:-90px;top:-125px}
+.enquiry-card h2{font:500 clamp(31px,3.5vw,45px)/1.12 var(--serif);letter-spacing:-1px;margin:15px 0}
+.enquiry-card p{font-size:12px;line-height:1.9;color:var(--muted);max-width:390px;margin:0}
+.enquiry-options{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:relative;z-index:1}
+.enquiry-option{display:flex;justify-content:space-between;align-items:center;padding:17px 16px;border:1px solid #cfc7bb;background:#f8f6f1;font-size:11px;transition:.25s}
+.enquiry-option:hover{background:#292722;color:#fff;border-color:#292722;transform:translateY(-2px)}
+.enquiry-foot{font-size:9px;color:var(--muted);letter-spacing:.5px;margin-top:13px;grid-column:2}
+@media(max-width:700px){.enquiry-card{grid-template-columns:1fr;padding:30px 23px;gap:25px}.enquiry-foot{grid-column:1}.quick-enquiry{padding-bottom:75px}}
 </style></head>
 <body>
 <header class="wrap"><a class="brand" href="#">The Diverse Photographer<small>Nottingham · Photography</small></a><nav><a href="#work">Portfolio</a><a href="#about">About</a><a href="#services">Sessions</a><a class="nav-cta" href="#contact">Get in touch ↗</a></nav></header>
@@ -37,6 +48,16 @@ footer{background:#292722;color:#a9a196;padding:24px 0;border-top:1px solid #494
 <section class="hero wrap"><div class="hero-copy"><div class="eyebrow reveal">Photography with feeling</div><h1 class="reveal d1">Your story,<br><em>beautifully</em><br>unfolding.</h1><p class="reveal d2">Honest, heartfelt photography for the people and moments that make life yours. Portraits, family stories, weddings and everything in between.</p><a class="button reveal d2" href="#work">Explore the galleries <span>↗</span></a></div>
 <div class="hero-art reveal d1"><div class="hero-main"><img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1100&q=85" alt="Portrait photography placeholder"><div class="photo-caption">The beauty of being you.</div></div><div class="hero-top"><img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=700&q=85" alt="Family photography placeholder"></div><div class="hero-bottom"><img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=700&q=85" alt="Wedding photography placeholder"></div><div class="stamp">Made of<br>moments</div></div></section>
 <section class="intro wrap"><div class="eyebrow reveal">A little about the feeling</div><h2 class="reveal d1">Not just photographs. <em>Little pieces of life</em>, kept close for years to come.</h2></section>
+
+<section class="quick-enquiry wrap" aria-label="Quick photography enquiry"><div class="enquiry-card reveal">
+<div><div class="eyebrow">A quick enquiry</div><h2>What would you love<br>to remember?</h2><p>Choose the kind of session you're thinking about and start a little conversation with Adele. No pressure — just a friendly first hello.</p></div>
+<div><div class="enquiry-options">
+<a class="enquiry-option" href="mailto:adelesthorpe@gmail.com?subject=Portrait%20photography%20enquiry">Portraits <span>↗</span></a>
+<a class="enquiry-option" href="mailto:adelesthorpe@gmail.com?subject=Family%20photography%20enquiry">Family <span>↗</span></a>
+<a class="enquiry-option" href="mailto:adelesthorpe@gmail.com?subject=Wedding%20photography%20enquiry">Weddings <span>↗</span></a>
+<a class="enquiry-option" href="mailto:adelesthorpe@gmail.com?subject=Event%20photography%20enquiry">Events & more <span>↗</span></a>
+</div><div class="enquiry-foot">Your email app will open with a subject ready to go.</div></div>
+</div></section>
 <section class="work wrap" id="work"><div class="section-head reveal"><h2>Explore the stories</h2><p>Every chapter deserves its own space. Find the gallery that feels like you.</p></div><div class="gallery">
 <a class="gallery-card reveal" href="#contact"><div class="gallery-image"><img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&w=900&q=85" alt="Portrait gallery placeholder"></div><div class="gallery-meta"><strong>Portraits</strong><span>01 / Discover ↗</span></div></a>
 <a class="gallery-card reveal d1" href="#contact"><div class="gallery-image"><img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=900&q=85" alt="Family gallery placeholder"></div><div class="gallery-meta"><strong>Family</strong><span>02 / Discover ↗</span></div></a>
